@@ -1,26 +1,12 @@
-# ---------------- CORE PYTHON LIBRARIES ----------------
-numpy==1.26.4
-scipy==1.11.4
-pandas==2.1.4
-
-# ---------------- MACHINE LEARNING ----------------
-torch==2.1.0
-torchvision==0.16.0
-torchaudio==2.1.0
-timm==0.9.12
-
-# ---------------- COMPUTER VISION ----------------
-opencv-python==4.9.0.80
-Pillow==10.2.0
-
-# ---------------- STREAMLIT FRONTEND ----------------
-streamlit==1.32.0
-
-# ---------------- FAISS / NEAREST NEIGHBORS ----------------
-faiss-cpu==1.7.4
-
-# ---------------- PROGRESS BAR ----------------
-tqdm==4.66.2
-
-# ---------------- JSON / PATH ----------------
-python-dateutil==2.9.0
+streamlit
+numpy
+scipy
+opencv-python-headless
+pillow
+torch
+torchvision
+timm
+faiss-cpu
+scikit-learn
+tqdm
+matplotlib
